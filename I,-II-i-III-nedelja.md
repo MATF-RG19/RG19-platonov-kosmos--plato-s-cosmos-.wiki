@@ -1,5 +1,5 @@
-Na projektu je rađeno tokom semestra (bez komitovanja), te 
-se ne može tačno odrediti kada je koji deo projekta urađen.
+*Na projektu je rađeno tokom semestra (bez komitovanja), te 
+se ne može tačno odrediti vremenski okvir kada je koji deo projekta urađen.*
 
 ## Do sada je urađeno:
 - [x] Izvršena osnovna inicijalizacija
@@ -8,5 +8,6 @@ se ne može tačno odrediti kada je koji deo projekta urađen.
 
 ## U planu:
 - [ ] Implementirati pravilnu projekciju svakog tela na ekran
-- [ ]
-- [ ]
+- [ ] Implementirati *random* generisanje tačke (ka kojoj se telo kreće) na ekranu
+- [ ] Proširiti skup mogućih tela
+- [ ] Unaprediti ispis grešaka
