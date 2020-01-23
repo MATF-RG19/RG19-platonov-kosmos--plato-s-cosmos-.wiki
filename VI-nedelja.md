@@ -5,7 +5,7 @@
 - [x] Sređen ispis teksta (pri završetku igre)
 - [x] Poboljšana funkcija za iscrtavanje tela
 
-##U planu:
+## U planu:
 - [x] Finalizovati projekat
 - [x] Isčistiti kod
 
